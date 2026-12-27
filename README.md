@@ -39,3 +39,7 @@ Distinguish possible breeding conditions from the place where adult insects were
 [English mosquito and fly prevention](https://maribsanitation.wordpress.com/en/mosquito-fly-prevention/)
 
 [المكتبة الأم للمكافحة](https://github.com/marabelmadennhsanitation/pest-control-services) · هذه إرشادات توعوية، ليست تشخيصاً أو ضماناً للتغطية الفورية؛ تُراجع منطقة العقار وملاءمة العمل والموافقات قبل التنفيذ. لا تُنشر بيانات العملاء في Issues.
+
+## منشور توعوي مرتبط / Related educational social post
+
+- [Instagram — ماء الحوش وتجمع البعوض / Standing water and mosquitoes](https://www.instagram.com/p/DhVD9rQie4r/) — منشور توعوي عن المياه المتجمعة في الحوش وعلاقتها بنشاط البعوض؛ لا يدّعي موقعاً جغرافياً أو إجراءً ميدانياً محدداً. / Educational post on standing water and mosquito prevention.
