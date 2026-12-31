@@ -43,3 +43,15 @@ Distinguish possible breeding conditions from the place where adult insects were
 ## منشور توعوي مرتبط / Related educational social post
 
 - [Instagram — ماء الحوش وتجمع البعوض / Standing water and mosquitoes](https://www.instagram.com/p/DhVD9rQie4r/) — منشور توعوي عن المياه المتجمعة في الحوش وعلاقتها بنشاط البعوض؛ لا يدّعي موقعاً جغرافياً أو إجراءً ميدانياً محدداً. / Educational post on standing water and mosquito prevention.
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [YouTube — مكافحة الذباب والبعوض في الشارقة](https://www.youtube.com/watch?v=S6f0FIqUV_0)
+- [YouTube — الوقاية من البعوض والذباب في دبي](https://www.youtube.com/watch?v=_d4EqtMiQKI)
+- [YouTube — مكافحة البعوض والذباب في رأس الخيمة](https://www.youtube.com/watch?v=9OX191HvADA)
+- [TikTok — الشارقة: المياه الراكدة وأصص النباتات](https://www.tiktok.com/@marab_elmadennh_ph/video/7724955006285122817)
+- [TikTok — دبي: الذباب ومصادر تجمعه في المطبخ](https://www.tiktok.com/@marab_elmadennh_ph/video/7724955787025517845)
+- [TikTok — رأس الخيمة: شبك النوافذ ومصادر المياه الراكدة](https://www.tiktok.com/@marab_elmadennh_ph/video/7724956160737938708)
